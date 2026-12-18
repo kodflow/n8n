@@ -48,7 +48,7 @@ Enforced by `commit-validate.sh` hook.
 | `/init` | Personalize + validate |
 | `/plan` | Planning mode |
 | `/do` | Iterative task execution |
-| `/review` | Code review (3 tiers: agents + Qodo + CodeRabbit) |
+| `/review` | Code review (2 tiers: agents + CodeRabbit) |
 | `/search` | Documentation research |
 | `/docs` | Deep project docs generation |
 | `/test` | E2E testing (Playwright) |

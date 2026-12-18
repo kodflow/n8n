@@ -76,7 +76,7 @@ Lifecycle hooks delegate from workspace stubs to `/etc/devcontainer-hooks/` (ima
 | Container | Docker (via feature), kubectl, Helm |
 | Network | ping, dig, nmap, traceroute, mtr, tcpdump, netcat, whois, iperf3, net-tools |
 | VPN | OpenVPN, WireGuard, StrongSwan (IPsec), PPTP |
-| Code Quality | ShellCheck, ktn-linter, grepai, CodeRabbit, Qodo, RTK |
+| Code Quality | ShellCheck, ktn-linter, grepai, CodeRabbit, RTK |
 | Shell | Zsh (default `$SHELL`) + Oh My Zsh + Powerlevel10k |
 
 ## Shell Startup Optimization (v3)
@@ -146,7 +146,7 @@ Configured in `mcp.json.tpl`:
 | `/init` | Project initialization check |
 | `/plan` | Planning mode for implementation strategy |
 | `/do` | Iterative task execution loop (RLM) |
-| `/review` | AI-powered code review (3-tier: agents + Qodo + CodeRabbit) |
+| `/review` | AI-powered code review (2-tier: agents + CodeRabbit) |
 | `/search` | Documentation research with official sources |
 | `/docs` | Deep project documentation generation (multi-agent) |
 | `/test` | E2E testing with Playwright MCP |
